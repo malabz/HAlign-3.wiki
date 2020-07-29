@@ -1,9 +1,11 @@
-## clustering
+* [clustering]()
 
-[length]()
+* [pairwise alignment]()
 
-[guide tree]() (ongoing)
+* [suffix tree]()
 
-## main project
+* [others]()
 
-[Halign](http://lab.malab.cn/soft/halign/)
+---
+
+this project is aimed at improving a part of [Halign](http://lab.malab.cn/soft/halign/)
