@@ -1,4 +1,4 @@
-* [summary]()
+* [summary](https://github.com/malabz/stmsa/wiki/%E7%BB%BC%E8%BF%B0)
 
 * [pairwise alignment](https://github.com/malabz/stmsa/wiki/%E5%8F%8C%E5%BA%8F%E5%88%97%E6%AF%94%E5%AF%B9)
 
