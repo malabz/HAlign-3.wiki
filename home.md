@@ -7,7 +7,3 @@
 * [clustering](https://github.com/malabz/stmsa/wiki/%E8%81%9A%E7%B1%BB)
 
 * [others](https://github.com/malabz/stmsa/wiki/%E6%9D%82%E9%A1%B9)
-
----
-
-this project is aimed at improving a part of [Halign](http://lab.malab.cn/soft/halign/)
