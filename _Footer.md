@@ -1,1 +1,1 @@
-this project is aimed at improving a part of [Halign](http://lab.malab.cn/soft/halign/)
+this project is aimed at improving a part of [Halign 2.0](http://lab.malab.cn/soft/halign/)
