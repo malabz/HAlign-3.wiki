@@ -12,6 +12,6 @@ stmsa主体使用星比对策略，主要步骤如下：
 
 在[双序列比对](https://github.com/malabz/stmsa/wiki/%E5%8F%8C%E5%BA%8F%E5%88%97%E6%AF%94%E5%AF%B9)中，stmsa使用了needleman-wunsch算法。
 
-星比对基于这样一个假设：当模式串和主串包含大于一定长度的相同子串时，该子串即为模式串和主串的同源子序列。[同源区段匹配](https://github.com/malabz/stmsa/wiki/%E5%90%8C%E6%BA%90%E5%8C%BA%E6%AE%B5%E5%8C%B9%E9%85%8D)中会更详细地讨论该问题。
+[星比对](https://github.com/malabz/stmsa/wiki/%E6%98%9F%E6%AF%94%E5%AF%B9)基于这样一个假设：当模式串和主串包含大于一定长度的相同子串时，该子串即为模式串和主串的同源子序列。[同源区段匹配](https://github.com/malabz/stmsa/wiki/%E5%90%8C%E6%BA%90%E5%8C%BA%E6%AE%B5%E5%8C%B9%E9%85%8D)中会更详细地讨论该问题。
 
 此外，stmsa也对软件进行了一些[优化](https://github.com/malabz/stmsa/wiki/%E6%9D%82%E9%A1%B9)。
