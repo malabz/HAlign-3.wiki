@@ -1,4 +1,4 @@
-stmsa主体使用星比对策略，主要步骤如下：
+stmsa的核心为星比对策略，主要步骤如下：
 
 1. 选择一条[中心序列](https://github.com/malabz/stmsa/wiki/%E6%98%9F%E6%AF%94%E5%AF%B9#%E4%B8%AD%E5%BF%83%E5%BA%8F%E5%88%97%E9%80%89%E6%8B%A9)，构建后缀树。
 
