@@ -16,4 +16,4 @@ stmsa的核心为星比对策略，主要步骤如下：
 
 此外，stmsa也对软件进行了一些[优化](https://github.com/malabz/stmsa/wiki/%E6%9D%82%E9%A1%B9)。
 
-目前，[实验室](http://123.57.240.48/forum.php?mod=viewthread&tid=8672)正在撰写关于多序列比对的[资料](http://lab.malab.cn/~cjt/MSA/)，方便读者查阅。
+目前，[实验室](http://123.57.240.48/forum.php?mod=viewthread&tid=8672)正在撰写关于多序列比对的[资料](http://lab.malab.cn/~cjt/MSA/)，目前由[另一名同学](https://github.com/orgs/malabz/people/Guuhua)维护。
